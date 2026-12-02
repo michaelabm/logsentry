@@ -1,7 +1,8 @@
 # LogSentry
 Scanning or attacking systems you do not own is illegal.
 This project uses only made-up sample logs.
-# LogSentry: Failed Login Detector (Week 2)
+
+# LogSentry: Failed Login Detector 
 
 Detects possible brute-force attacks by flagging IPs with too many failed logins in a short time.
 
