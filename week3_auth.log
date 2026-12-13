@@ -1,0 +1,8 @@
+Dec  7 10:15:01 server sshd[1234]: Failed password for admin from 10.0.0.5 port 22 ssh2
+Dec  7 10:15:10 server sshd[1234]: Failed password for admin from 10.0.0.5 port 22 ssh2
+Dec  7 10:15:20 server sshd[1234]: Failed password for admin from 10.0.0.5 port 22 ssh2
+Dec  7 10:15:30 server sshd[1234]: Failed password for root from 10.0.0.5 port 22 ssh2
+Dec  7 10:15:40 server sshd[1234]: Failed password for root from 10.0.0.5 port 22 ssh2
+Dec  7 10:15:50 server sshd[1234]: Failed password for root from 10.0.0.5 port 22 ssh2
+Dec  7 10:16:00 server sshd[1240]: Failed password for bob from 10.0.0.7 port 22 ssh2
+Dec  7 10:17:00 server sshd[1241]: Accepted password for alice from 192.168.1.20 port 22 ssh2
